@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>스프링캠프</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1c1933">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="스프링캠프">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#1c1933;color:#fff;font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overscroll-behavior:none;-webkit-text-size-adjust:100%}
+#f{position:fixed;inset:0;width:100%;height:100%;border:0;background:#1c1933;visibility:hidden}#f.on{visibility:visible}
+#w{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:28px;text-align:center}#w img,#s img{width:104px;height:104px;border-radius:24px}#w h1{margin:0;font-size:28px}#w p{margin:0;color:#cfcbe8;font-size:16px;line-height:1.6}
+#s{position:fixed;inset:0;background:#1c1933;overflow:auto;padding:max(28px,env(safe-area-inset-top)) 24px 40px;z-index:3}#s .in{max-width:430px;margin:0 auto}#s h1{font-size:28px;margin:16px 0 6px}#s p{font-size:17px;line-height:1.65;color:#dedbf0;margin:8px 0}#s ol{padding-left:24px;font-size:18px;line-height:1.65;margin:18px 0}#s li{margin:12px 0}#s b{color:#fff}
+button,.b{display:block;width:100%;min-height:54px;margin-top:12px;border:0;border-radius:13px;font:inherit;font-size:18px;font-weight:700;background:#fff;color:#2d2a4a;cursor:pointer;touch-action:manipulation;text-align:center;text-decoration:none;line-height:54px;padding:0 14px}button.q{background:none;color:#fff;border:1px solid #77729c}
+#n{position:fixed;left:12px;right:12px;bottom:max(14px,env(safe-area-inset-bottom));z-index:4;background:#2d2a4a;border:1px solid #6a658f;border-radius:18px;padding:18px;box-shadow:0 10px 40px rgba(0,0,0,.45);max-width:480px;margin:0 auto}#n h2{margin:0 0 4px;font-size:20px}#n p{margin:0;color:#dedbf0;font-size:16px;line-height:1.55}#n div{display:grid;grid-template-columns:1fr 1.6fr;gap:10px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div id="w"><img src="icon-192.png" alt=""><h1>스프링캠프</h1><p id="wt">여는 중이에요</p></div>
+<iframe id="f" title="스프링캠프" allow="microphone *; camera *; autoplay *; clipboard-read *; clipboard-write *; fullscreen *"></iframe>
+<section id="s" hidden></section>
+<section id="n" hidden><h2 id="nh">새 글 알림 켜기</h2><p id="np">새 글과 공지가 오면 알려 드리고, 아이콘에 안 읽은 수가 보여요.</p><div><button class="q" id="n0" type="button">나중에</button><button id="n1" type="button">알림 켜기</button></div></section>
+<script src="app.js"></script>
+</body>
+</html>
